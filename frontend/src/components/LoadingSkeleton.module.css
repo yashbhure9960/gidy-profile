@@ -1,0 +1,56 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 24px;
+}
+
+.cover {
+  height: 220px;
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  margin-bottom: 16px;
+  animation: shimmer 1.5s infinite;
+  background: linear-gradient(90deg, var(--bg-card) 25%, var(--bg-card-hover) 50%, var(--bg-card) 75%);
+  background-size: 200% 100%;
+}
+
+.heroRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: -40px;
+}
+
+.heroInfo {
+  flex: 1;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.line {
+  height: 16px;
+  border-radius: 8px;
+}
+
+.wide { width: 60%; height: 28px; }
+.mid { width: 45%; }
+.narrow { width: 70%; height: 12px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  height: 200px;
+  border-radius: var(--radius);
+}

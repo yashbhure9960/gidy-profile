@@ -1,0 +1,14 @@
+# render.yaml - Render FREE TIER deployment config
+services:
+  - type: web
+    name: gidy-profile-yash-bhure
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install --prefix backend && npm install --prefix frontend --include=dev && npm run build --prefix frontend
+    startCommand: node backend/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 20.11.0
